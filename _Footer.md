@@ -1,0 +1,1 @@
+<sub>ZNPCsPlus by Pyr and D3v1s0m ([Pyrbu/ZNPCsPlus](https://github.com/Pyrbu/ZNPCsPlus)) · Fork maintained by BlockStorm · Licensed under the [GNU GPL v3.0](https://github.com/BlockStormHU/mc-znpcsplus-fork/blob/2.X/LICENSE) · [BlockStormHU/mc-znpcsplus-fork](https://github.com/BlockStormHU/mc-znpcsplus-fork)</sub>
