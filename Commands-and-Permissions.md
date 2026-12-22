@@ -61,7 +61,7 @@ registered on your server.
 | `dynamic` | `/npc skin shop dynamic %player_name%` | Resolve the name for each viewer, so it follows skin changes. The name can contain PlaceholderAPI placeholders. |
 | `mirror` | `/npc skin shop mirror` | Every player sees the NPC with their own skin. |
 | `url` | `/npc skin shop url classic <url>` | Load a skin image from a URL. The variant is `classic` or `slim`. |
-| `file` | `/npc skin shop file myskin.png` | Load a skin image from the `plugins/ZNPCsPlus/skins` folder. Tab completion lists the files there. |
+| `file` | `/npc skin shop file myskin.png` | Load a skin image from the `plugins/ZNPCsPlus/skins` folder: PNG, up to 1 MB. Tab completion lists the files there. |
 
 `url` and `file` send the image to [MineSkin](https://mineskin.org/) to get a signed skin, so the server needs
 internet access for them (as it does for `static` and `dynamic`, which look the skin up online).
@@ -98,6 +98,8 @@ Actions run when a player clicks the NPC. Indexes start at **0**; `/npc action l
 | `/npc action delete <id> <index>` | Remove one action. |
 | `/npc action clear <id>` | Remove all actions. |
 | `/npc action list <id>` | List the actions. |
+
+A click only counts if the player can see the NPC and is close enough to reach it.
 
 - `<click>`: `ANY_CLICK`, `LEFT_CLICK` or `RIGHT_CLICK`.
 - `<cooldown>`: seconds before the same player can trigger this action again (decimals allowed, `0` for none).
@@ -155,11 +157,7 @@ Defaults are from the code. All of these are available on every NPC type unless 
 | `/npc storage save` | Save all NPCs now. |
 | `/npc storage reload` | Reload all NPCs from storage, dropping unsaved changes. |
 | `/npc storage import <importer>` | Import NPCs from another plugin's data (see below). |
-| `/npc storage migrate <from> <to> [force]` | Copy NPCs between `YAML`, `SQLITE` and `MYSQL`. NPCs whose ID already exists in the target are skipped. |
-
-> **Known issue:** the `force` argument of `migrate` (meant to overwrite NPCs with the same ID) is never applied in
-> this version, because the command checks for it after the two storage types have already been read. Remove the
-> conflicting NPCs from the target first if you need to overwrite them.
+| `/npc storage migrate <from> <to> [force]` | Copy NPCs between `YAML`, `SQLITE` and `MYSQL`. NPCs whose ID already exists in the target are skipped, unless you add `true` at the end. |
 
 | Importer | Reads |
 |---|---|
