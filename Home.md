@@ -16,7 +16,7 @@ D3v1s0m.
 - Fixes for imports, commands, skins, holograms and errors when NPCs change while players join
 - An update notice that looks at the releases of this fork
 
-The [README](https://github.com/BlockStormHU/mc-znpcsplus-fork#-what-this-fork-changes) has the full list. Both the NPC
+The [README](https://github.com/BlockStormHU/mc-znpcsplus-fork#what-this-fork-changes) has the full list. Both the NPC
 files and the config are the same as upstream's, so you can switch in either direction by replacing the jar.
 
 The pages in this wiki were written against the source code of this fork (version `2.1.0-bs.1`). Where they disagree
